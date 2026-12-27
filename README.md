@@ -15,3 +15,13 @@ At noise amplitude `0.1`:
 At noise amplitude `0.5`:
 
 ![GNU Radio receiver input at noise amplitude 0.5](images/radar_noise_0_5.png)
+
+## Team
+
+- Maher Gamal Owais
+- Omar Ashraf Gipaly
+- Alaa Mustafa Gomaa
+
+## Project report
+
+[Receiver Noise and Sensitivity (PDF)](docs/Receiver_Noise_and_Sensitivity.pdf)
