@@ -176,7 +176,7 @@ blocks:
     marker4: '-1'
     name: 'Receiver Input: Clean vs Noisy'
     nconnections: '2'
-    size: '1024, 500'
+    size: '1024'
     srate: samp_rate
     stemplot: 'False'
     style1: '1'
