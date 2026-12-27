@@ -6,6 +6,12 @@ An educational GNU Radio flowgraph that adds complex Gaussian noise to a baseban
 
 Install GNU Radio 3.10 or later, then open `Radar_Receiver_Noise_Sensitivity.grc` in GNU Radio Companion and click **Run**. Move **Noise Amplitude** to compare the clean and noisy traces.
 
-## Demo image
+## Slider examples
 
-A live screenshot could not be captured in the current environment: GNU Radio Companion exited before displaying a window. No simulated or substitute screenshot is presented as a live capture.
+At noise amplitude `0.1`:
+
+![GNU Radio receiver input at noise amplitude 0.1](images/radar_noise_0_1.png)
+
+At noise amplitude `0.5`:
+
+![GNU Radio receiver input at noise amplitude 0.5](images/radar_noise_0_5.png)
